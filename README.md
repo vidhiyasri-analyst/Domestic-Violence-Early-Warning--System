@@ -18,8 +18,7 @@ This project analyzes domestic violence data to build an Early Warning System th
 - Analysis of early warning signs
 
 ## 📁 Files in this Repository
-- Violence.ipynb - Main Analysis and Model Code
-- Domestic violence.csv - Dataset Used
+- Violence_.ipynb - Main Analysis and Model Code
 
 ## 🎯 Goal
 To use data to understand risk patterns and support timely action, awareness, and prevention.
